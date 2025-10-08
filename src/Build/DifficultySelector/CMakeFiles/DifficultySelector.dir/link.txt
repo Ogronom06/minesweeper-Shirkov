@@ -1,0 +1,2 @@
+/usr/bin/ar qc libDifficultySelector.a CMakeFiles/DifficultySelector.dir/DifficultySelector.cpp.o
+/usr/bin/ranlib libDifficultySelector.a

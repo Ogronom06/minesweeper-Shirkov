@@ -1,0 +1,2 @@
+/usr/bin/ar qc libGame.a CMakeFiles/Game.dir/Game.cpp.o CMakeFiles/Game.dir/Cell.cpp.o
+/usr/bin/ranlib libGame.a

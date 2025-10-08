@@ -1,0 +1,9 @@
+/home/ogronom/MineSweeper/src/Build/CMakeFiles/Minesweeper.dir
+/home/ogronom/MineSweeper/src/Build/CMakeFiles/edit_cache.dir
+/home/ogronom/MineSweeper/src/Build/CMakeFiles/rebuild_cache.dir
+/home/ogronom/MineSweeper/src/Build/Game/CMakeFiles/Game.dir
+/home/ogronom/MineSweeper/src/Build/Game/CMakeFiles/edit_cache.dir
+/home/ogronom/MineSweeper/src/Build/Game/CMakeFiles/rebuild_cache.dir
+/home/ogronom/MineSweeper/src/Build/DifficultySelector/CMakeFiles/DifficultySelector.dir
+/home/ogronom/MineSweeper/src/Build/DifficultySelector/CMakeFiles/edit_cache.dir
+/home/ogronom/MineSweeper/src/Build/DifficultySelector/CMakeFiles/rebuild_cache.dir
